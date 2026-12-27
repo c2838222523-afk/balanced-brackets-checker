@@ -3,9 +3,9 @@
 Reads the single file in /input, writes /output/<id>.out.
 Only the six ASCII bracket bytes count; every other byte is ignored,
 wherever it stands (quotes, backslashes, wide brackets, NUL, BOM).
-Lines end at LF only: raw bytes are split on b"\\n" and the empty
-piece after the file's trailing LF is dropped, so a genuinely empty
-last line (file ending in two LFs) still gets its own verdict.
+Lines end at LF only: raw bytes are split on the LF byte and the
+empty piece after the file's trailing LF is dropped, so a genuinely
+empty last line (file ending in two LFs) still gets its own verdict.
 A list is the stack, so 10,800-deep nests need no recursion.
 """
 import os

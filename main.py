@@ -47,3 +47,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+# Verdicts are lowercase true/false, one per input line, LF-terminated.

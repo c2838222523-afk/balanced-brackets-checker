@@ -7,6 +7,7 @@ Lines end at LF only: raw bytes are split on the LF byte and the
 empty piece after the file's trailing LF is dropped, so a genuinely
 empty last line (file ending in two LFs) still gets its own verdict.
 A list is the stack, so 10,800-deep nests need no recursion.
+Crossed kinds such as ([)] fail: a closer must match the latest opener.
 """
 import os
 

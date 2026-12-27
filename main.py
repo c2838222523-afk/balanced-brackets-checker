@@ -8,6 +8,7 @@ empty piece after the file's trailing LF is dropped, so a genuinely
 empty last line (file ending in two LFs) still gets its own verdict.
 A list is the stack, so 10,800-deep nests need no recursion.
 Crossed kinds such as ([)] fail: a closer must match the latest opener.
+An opener left open, or a closer with nothing open, also fails the line.
 """
 import os
 

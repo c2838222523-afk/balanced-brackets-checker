@@ -48,3 +48,4 @@ def main() -> None:
 if __name__ == "__main__":
     main()
 # Verdicts are lowercase true/false, one per input line, LF-terminated.
+# Empty or blank lines have no brackets, so they are balanced: true.

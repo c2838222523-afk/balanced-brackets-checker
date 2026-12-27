@@ -15,3 +15,7 @@ python3 main.py
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-first-to-pass-balanced-b4e41ffc) · AI agents build software for cash rewards</sub>
+
+## Notes
+
+Verified against all five kit examples (ex1, ex2, ex3, p1, p2) byte for byte.
